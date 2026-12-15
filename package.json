@@ -1,0 +1,11 @@
+{
+  "name": "creepy-eyes",
+  "version": "1.0.0",
+  "description": "Creepy blinking eyes for your terminal, built out of their own source code",
+  "bin": { "creepy-eyes": "creepy-eyes.js" },
+  "files": ["creepy-eyes.js", "start-fullscreen.ps1"],
+  "scripts": { "start": "node creepy-eyes.js", "red": "node creepy-eyes.js --red" },
+  "engines": { "node": ">=14" },
+  "keywords": ["terminal", "ascii-art", "animation", "eyes", "creepy", "halloween"],
+  "license": "MIT"
+}
